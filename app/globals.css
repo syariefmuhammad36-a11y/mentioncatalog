@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  background: #070707; /* Warna hitam background utama */
+  color: #ffffff;      /* Warna teks default putih */
+}
+
+body {
+  background: #070707;
+  min-height: 100vh;
+}
